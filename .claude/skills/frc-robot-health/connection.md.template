@@ -1,0 +1,20 @@
+<!-- TEMPLATE — copy this file to `connection.md` in this same directory
+     (.claude/skills/frc-robot-health/connection.md) and fill in your own team's values.
+     This is treated as your team's own private instance detail, not generic content — it's
+     the one thing frc-robot-health needs to know which repo to read. -->
+
+# Connection point to your team's actual robot code
+
+Tracked (not gitignored) — this is just a repo URL, not sensitive by itself. Only the
+generated output in `data/robot-health/` is gitignored, since that's where any operational
+detail lives.
+
+- **Repo:** `<fill in — e.g. https://github.com/your-org/your-robot-repo>`
+- **Project root inside the repo:** `<fill in — the Gradle project root; "." if the repo root
+  IS the Gradle project root>`
+- **Source root:** `<fill in — typically src/main/java/frc/robot/ under the project root>`
+- **Constants file(s) to scan for conflicts:** `<fill in — path(s) to Constants.java or
+  equivalent>`
+
+Update this file if the repo moves, the project structure changes, or your team adds a second
+robot-code repo worth checking (e.g. a practice-bot repo on a different controller).

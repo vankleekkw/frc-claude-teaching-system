@@ -1,0 +1,21 @@
+NOTICE
+
+This repository is licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE.md).
+
+Required Notice, per the PolyForm Noncommercial License 1.0.0's "Notices" term of the upstream
+project this content is adapted from:
+
+The WPILib-2027 / SystemCore package-map facts and verification methodology described in
+`.claude/skills/frc-java-core/references/wpilib-2027-systemcore.md` are adapted and condensed
+from `unlabs-llc/frc-2027-wpilib-ai-toolkit` (the `current-wpilib-2027` skill), Copyright
+Unlabs, LLC, licensed under the PolyForm Noncommercial License 1.0.0.
+
+  https://github.com/unlabs-llc/frc-2027-wpilib-ai-toolkit
+
+The content in this repository is reimplemented and condensed, not copied verbatim, from that
+project. See that project's own COMMERCIAL-LICENSE.md if you need commercial terms for that
+content beyond noncommercial use.
+
+The `frc-behavior-first` skill (`.claude/skills/frc-behavior-first/SKILL.md`) is also inspired
+by a skill of the same name in `unlabs-llc/frc-2027-wpilib-ai-toolkit`, reimplemented here
+rather than copied.
