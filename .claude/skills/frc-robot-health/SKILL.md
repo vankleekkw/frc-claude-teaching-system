@@ -33,10 +33,10 @@ doc).
 ## Job 2 — plain-language changelog entry
 Read the last 10-15 commits (`git log --oneline -15`). Translate the technical messages into one
 or two plain-language sentences about what changed for the robot's behavior — not a line-by-line
-translation of each commit, a synthesis. Real example of what NOT to leave as-is: a commit
-message like "seperate launch curves of hubs and pass" means nothing to a non-coder; the
-plain-language version is something like "the shooter now aims differently depending on whether
-it's scoring in the hub or passing to a teammate." **Append** one dated entry to
+translation of each commit, a synthesis. Illustrative example of what NOT to leave as-is: a
+commit message like "fix shooter lookup table indexing" means nothing to a non-coder; the
+plain-language version is something like "the shooter now aims more accurately at different
+distances." **Append** one dated entry to
 `data/robot-health/changelog.md` (this one IS history — don't overwrite previous entries).
 
 ## Job 3 — configuration-conflict check (honestly scoped)

@@ -2,7 +2,7 @@
 
 This is a generic FRC (FIRST Robotics Competition) programming teaching system for Claude
 Code — a skill suite built to help a team's robot code **teach students**, not just produce
-code for them. It's adapted from Team 71 Hammond Robotics' own working instance, with every
+code for them. It's adapted from a working FRC team's private instance, with every
 team-identifying detail stripped out and replaced with placeholders your team fills in.
 
 ## What's actually real here
@@ -61,6 +61,12 @@ team-identifying detail stripped out and replaced with placeholders your team fi
    reads a question and loads the right skill combination. It's generic routing logic; once
    step 1 is done, it'll pull in your team-context skill automatically wherever a question
    needs your team's actual hardware.
+
+6. **Keep your own instance private.** Once you fill in steps 1-2, `data/teaching-log.md` and
+   anything `frc-robot-health` generates will contain your team's real students and real robot
+   details. This repo is a generic *template* — fork or clone it into your own **private** repo
+   for actual use, the same way this template itself was split out of a private instance. Don't
+   push your filled-in version back to a public fork.
 
 ## What's intentionally NOT here
 

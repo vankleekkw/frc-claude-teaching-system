@@ -7,7 +7,7 @@ the fix or finished code for a student's *own current* bug or mechanism is not â
 through a hint ladder or an agreed-behavior conversation instead. This is a pedagogical choice
 the system makes, not something FIRST's competition rules require.
 
-Adapted from Team 71 Hammond Robotics' own working instance, with every team-identifying
+Adapted from a working FRC team's private instance, with every team-identifying
 detail replaced by a template every adopting team fills in for themselves.
 
 ## What's in here
