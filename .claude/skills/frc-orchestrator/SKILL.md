@@ -90,24 +90,8 @@ Read the question and route to the appropriate skill combination:
 → your own team-context skill for your team's specific setup details
 
 ### Complex questions that span multiple areas
-Some questions need multiple skills simultaneously. Examples:
-
-**"How do we improve our auto to score more fuel like top teams in our district?"**
-→ `frc-game-analysis` (scoring rules) + `frc-top-teams-rankings` (who to study)
-+ `frc-top-teams-code` (how they implement it) + your own team-context skill (adapt to our hardware)
-
-**"Can you write a turret simulation for me?"**
-→ This is the student's own mechanism, not a concept question — route through
-`frc-behavior-first` first (agree what the sim should produce), then `frc-simulation`
-(sim pattern) + your own team-context skill (exact gear ratios) + `frc-java-core` (subsystem
-structure) as *guidance the student builds from*, not a delivered sim class. If it's instead
-"how does WPILib simulation work in general?" (a concept question, not their own mechanism),
-answer directly — that distinction is the Teaching Posture rule below, not optional
-per-skill judgment.
-
-**"A student is learning to code for the first time — where do they start?"**
-→ `frc-java-basics` (foundation) + `frc-dev-workflow` (Git setup)
-+ `frc-java-core` (WPILib intro) + `frc-simulation` (sim-first approach)
+Some questions need multiple skills simultaneously — worked examples in
+`references/routing-examples.md`.
 
 ---
 
@@ -169,6 +153,12 @@ first, the question is still pending once the name arrives — answer it in that
 then log it. Logging is bookkeeping about an answer that happened, never a substitute for
 giving one. If the reply you're about to send only confirms a log entry and doesn't actually
 answer anything, that's the bug — stop and answer the real question before sending.
+
+**7. Keep distinct issues isolated.** When a second, genuinely separate issue comes up on the
+same codebase in one session, treat it as independent by default — no shared severity language,
+no implied causal link to an earlier issue, unless you've actually traced and verified a concrete
+code path connecting them. If you catch yourself writing "this is unrelated to X, but..." — check
+you're not importing X's framing anyway; state the new issue on its own terms.
 
 ---
 
