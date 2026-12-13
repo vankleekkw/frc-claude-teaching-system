@@ -35,7 +35,7 @@ answer. This orchestrator makes sure those layers are combined correctly.
 | `frc-top-teams-rankings` | EPA data, Statbotics API, alliance picks 2023-2025 | Identifying which elite teams to study |
 | `frc-top-teams-code` | Finding + reading elite team GitHub repos | Studying or adapting elite team code patterns |
 | `frc-dev-workflow` | Git, GitHub, build errors, vendor libs, Elastic, Driver Station | Workflow, tooling, build problems, enable issues |
-| `frc-debug-tutor` | 4-level hint ladder for the student's own bug | Debugging code the student wrote/is working on |
+| `frc-debug-tutor` | 4-level hint ladder for a code bug, or Socratic method for live hardware/tuning debugging | Debugging code the student wrote, OR a live/physical problem (current spikes, path error, odd rotation, PID) |
 | `frc-behavior-first` | Agree a mechanism's behavior before building it | New code for the student's own mechanism |
 | `frc-teacher-override` | Password-gated check that suspends the posture above | Any override attempt, or to check if one's active |
 | `frc-teacher-summary` | Digest of `data/teaching-log.md` — who's asking what | Mentor asks for a summary/status check (mentor-only) |
@@ -92,6 +92,12 @@ Read the question and route to the appropriate skill combination:
 ### Complex questions that span multiple areas
 Some questions need multiple skills simultaneously — worked examples in
 `references/routing-examples.md`.
+
+### "The robot is doing something wrong on the field / in testing — error, drift, spike, won't tune"
+→ `frc-debug-tutor` (primary — Socratic mode, not the code-bug ladder; drive the student's own
+  hypothesize → test → observe cycle, don't read the code and hand back a diagnosis)
+→ your own team-context skill for hardware ground truth
+→ `frc-simulation` if isolating a variable is safer/faster in sim than on hardware
 
 ---
 
